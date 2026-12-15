@@ -4,13 +4,13 @@
 
 [下载 58 秒演示视频](https://raw.githubusercontent.com/Fontaris/Tidelore/main/showcase/tidelore-pro.mp4) · [下载全部原图和视频](https://github.com/Fontaris/Tidelore/archive/refs/heads/main.zip)
 
-八张图都是 1440 × 2560 的 PNG。点开任意一张可以放大看细节。想跳着看视频的话，下面标了时间。片里的社区、帖子和统计数据用来演示操作。
+点开任意一张预览图，就能看到 1440 × 2560 的 PNG 原图。想跳着看视频的话，下面标了时间。片里的社区、帖子和统计数据用来演示操作。
 
 ## 00:02　找一个想去的版块
 
 <p align="center">
-  <a href="showcase/01-overview.png"><img src="showcase/01-overview.png" width="49%" alt="01 电脑和手机浏览同一个社区"></a>
-  <a href="showcase/02-topics.png"><img src="showcase/02-topics.png" width="49%" alt="02 从发现页逛版块和话题"></a>
+  <a href="showcase/01-overview.png"><img src="previews/01-overview.webp" width="49%" alt="01 电脑和手机浏览同一个社区"></a>
+  <a href="showcase/02-topics.png"><img src="previews/02-topics.webp" width="49%" alt="02 从发现页逛版块和话题"></a>
 </p>
 
 [01 · 论坛首页](showcase/01-overview.png)　/　[02 · 版块和话题](showcase/02-topics.png)
@@ -20,8 +20,8 @@
 ## 00:09　发帖，等一条回信
 
 <p align="center">
-  <a href="showcase/03-editor.png"><img src="showcase/03-editor.png" width="49%" alt="03 发帖、添加照片和文档、查看发布预览"></a>
-  <a href="showcase/04-replies.png"><img src="showcase/04-replies.png" width="49%" alt="04 深色模式下带图片、表情包和附件的评论"></a>
+  <a href="showcase/03-editor.png"><img src="previews/03-editor.webp" width="49%" alt="03 发帖、添加照片和文档、查看发布预览"></a>
+  <a href="showcase/04-replies.png"><img src="previews/04-replies.webp" width="49%" alt="04 深色模式下带图片、表情包和附件的评论"></a>
 </p>
 
 [03 · 发帖与预览](showcase/03-editor.png)　/　[04 · 评论与附件](showcase/04-replies.png)
@@ -31,8 +31,8 @@
 ## 00:30　谁回答了这个问题
 
 <p align="center">
-  <a href="showcase/05-questions.png"><img src="showcase/05-questions.png" width="49%" alt="05 提问者采纳了关于水面和天空曝光的回答"></a>
-  <a href="showcase/06-profile.png"><img src="showcase/06-profile.png" width="49%" alt="06 作者的个人主页和自己的个人工作区"></a>
+  <a href="showcase/05-questions.png"><img src="previews/05-questions.webp" width="49%" alt="05 提问者采纳了关于水面和天空曝光的回答"></a>
+  <a href="showcase/06-profile.png"><img src="previews/06-profile.webp" width="49%" alt="06 作者的个人主页和自己的个人工作区"></a>
 </p>
 
 [05 · 提问与采纳](showcase/05-questions.png)　/　[06 · 个人主页](showcase/06-profile.png)
@@ -42,8 +42,8 @@
 ## 00:41　换个角度看社区
 
 <p align="center">
-  <a href="showcase/07-admin.png"><img src="showcase/07-admin.png" width="49%" alt="07 仪表盘趋势图和站点品牌设置"></a>
-  <a href="showcase/08-delivery.png"><img src="showcase/08-delivery.png" width="49%" alt="08 听澜 Pro 的交付清单"></a>
+  <a href="showcase/07-admin.png"><img src="previews/07-admin.webp" width="49%" alt="07 仪表盘趋势图和站点品牌设置"></a>
+  <a href="showcase/08-delivery.png"><img src="previews/08-delivery.webp" width="49%" alt="08 听澜 Pro 的交付清单"></a>
 </p>
 
 [07 · 运营与站点品牌](showcase/07-admin.png)　/　[08 · 源码与部署](showcase/08-delivery.png)

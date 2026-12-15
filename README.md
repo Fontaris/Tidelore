@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="showcase/01-overview.png"><img src="showcase/01-overview.png" width="32%" alt="听澜论坛首页、手机阅读页和后台趋势"></a>
-  <a href="showcase/03-editor.png"><img src="showcase/03-editor.png" width="32%" alt="给帖子加上日落照片和散步路线，发布前预览"></a>
-  <a href="showcase/04-replies.png"><img src="showcase/04-replies.png" width="32%" alt="在评论里回一幅水彩，附上配色笔记"></a>
+  <a href="showcase/01-overview.png"><img src="previews/01-overview.webp" width="32%" alt="听澜论坛首页、手机阅读页和后台趋势"></a>
+  <a href="showcase/03-editor.png"><img src="previews/03-editor.webp" width="32%" alt="给帖子加上日落照片和散步路线，发布前预览"></a>
+  <a href="showcase/04-replies.png"><img src="previews/04-replies.webp" width="32%" alt="在评论里回一幅水彩，附上配色笔记"></a>
 </p>
 
 演示里有个帖子，叫《日落前六分钟，湖面来了一艘白帆》。
@@ -25,9 +25,9 @@
 ## 逛社区
 
 <p align="center">
-  <a href="showcase/02-topics.png"><img src="showcase/02-topics.png" width="32%" alt="发现版块和关注话题"></a>
-  <a href="showcase/05-questions.png"><img src="showcase/05-questions.png" width="32%" alt="在社区问答里查看已采纳的回答"></a>
-  <a href="showcase/06-profile.png"><img src="showcase/06-profile.png" width="32%" alt="作者的公开主页和自己的个人工作区"></a>
+  <a href="showcase/02-topics.png"><img src="previews/02-topics.webp" width="32%" alt="发现版块和关注话题"></a>
+  <a href="showcase/05-questions.png"><img src="previews/05-questions.webp" width="32%" alt="在社区问答里查看已采纳的回答"></a>
+  <a href="showcase/06-profile.png"><img src="previews/06-profile.webp" width="32%" alt="作者的公开主页和自己的个人工作区"></a>
 </p>
 
 喜欢拍日落，可以关注「落日收集」这个话题。想弄明白天空和水面怎样才能同时保留细节，可以去问答区提问，试过之后把最有用的一条回答标成已采纳。要是喜欢回答问题的那位作者，点头像就能接着读他写过的帖子。
@@ -37,8 +37,8 @@
 ## 自己办一个站
 
 <p align="center">
-  <a href="showcase/07-admin.png"><img src="showcase/07-admin.png" width="43%" alt="后台的社区趋势、内容构成和站点品牌预览"></a>
-  <a href="showcase/08-delivery.png"><img src="showcase/08-delivery.png" width="43%" alt="Pro 版的源码、文档、部署与答疑"></a>
+  <a href="showcase/07-admin.png"><img src="previews/07-admin.webp" width="43%" alt="后台的社区趋势、内容构成和站点品牌预览"></a>
+  <a href="showcase/08-delivery.png"><img src="previews/08-delivery.webp" width="43%" alt="Pro 版的源码、文档、部署与答疑"></a>
 </p>
 
 视频最后，我把站名换成了「白帆摄影社」。输入名字和标语时，右侧可以直接看效果。站点图标、浏览器标签页和主题色也能在后台调整，换品牌不用重新编译前端。
@@ -47,17 +47,17 @@
 
 ## 一篇帖子是怎么发出去的
 
-论坛和管理后台共用一个域名，前端分开构建。**论坛用 React Router 做服务端渲染，管理后台是挂在 `/admin/` 下的单页应用**。Node.js 负责分发页面和转发接口请求，发布规则、版块权限和附件归属由 Go 服务处理。
+论坛和管理后台共用一个域名，都用 React 19 和 TypeScript 编写，分开构建。**论坛用 React Router 做服务端渲染，管理后台是挂在 `/admin/` 下的单页应用**。Node.js 负责分发页面和转发接口请求，发布规则、版块权限和附件归属由 Go 服务处理。
 
 ```mermaid
 flowchart TD
-    A["电脑或手机浏览器"] --> B["Node.js 网关"]
-    B -->|"论坛页面"| C["React 19 · 服务端渲染"]
-    B -->|"/admin/"| D["管理后台 · 单页应用"]
+    A["浏览器"] --> B["Node.js 网关"]
+    B -->|"论坛页面"| C["论坛 SSR"]
+    B -->|"/admin/"| D["后台 SPA"]
     B -->|"接口与文件请求"| E["Go · Gin"]
     E --> F[("PostgreSQL")]
     E --> G[("Redis")]
-    E --> H["附件存储目录"]
+    E --> H["附件目录"]
 ```
 
 比如那篇日落帖，今晚先存草稿，明天再发布，沿用的还是同一个编号。发布时，服务端把正文、话题和附件引用放进同一个数据库事务里。中途有一步没写成，之前的草稿还在。楼下那份配色笔记则跟着回复走，和楼主的路线文件分开管理。
