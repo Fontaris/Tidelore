@@ -1,3 +1,5 @@
+**简体中文** | [English](ARCHITECTURE.en.md)
+
 [听澜首页](README.md) / 架构笔记
 
 # 从一篇带附件的草稿说起

@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 <h1 align="center">听澜 · Tidelore Pro</h1>
 
 <p align="center">一套可以搭在自己服务器上的社区论坛。电脑和手机，打开同一个网址就能用。</p>

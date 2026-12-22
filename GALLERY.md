@@ -1,3 +1,5 @@
+**简体中文** | [English](GALLERY.en.md)
+
 [听澜首页](README.md) / 实机画廊
 
 # 从一张日落到一幅水彩
